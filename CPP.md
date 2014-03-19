@@ -95,3 +95,22 @@ int main()
     where v1 contains 5 and v3 contains 9
 
 若v1与v2相同，那么location的first和second将分别指向v1.end()和v2.end()。若遇到不同处，则分别指向其不同处的迭代器。
+
+####如何清除std::string中的所有空字符，如回车、空格、Tab键等？
+示例代码如下：
+```cpp
+#include <algorithm>
+#include <string>
+#include <iostream>
+#include <cctype>
+
+int main()
+{
+    std::string str2 = "Text\n with\tsome \t  whitespaces\n\n";
+    str2.erase(std::remove_if(str2.begin(), 
+                          str2.end(),
+                          [](char x){return std::isspace(x);}),
+           str2.end());
+    std::cout << str2 << '\n';
+}
+```
