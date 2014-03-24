@@ -1,6 +1,3 @@
-Git
-------
-
 ###参考资料
 
 -----
@@ -25,11 +22,3 @@ use `git config -l` can show all the configuration of your git.
 ```sh
     git config --global (or --system or --local) --unset-all http.proxy
 ```
-Visual Studio
-------
-
-###Release版本调试的设置
-
-1. C/C++ -> 常规 -> 调试信息格式 ： 选择程序数据库(/Zi)或(/ZI), 注意：如果是库的话，只能(Zi)
-2. C/C++ -> 优化 -> 优化 ： 选择已禁止（/Od）
-3. 链接器 -> 调试 -> 生成调试信息：选择是 （/DEBUG）
