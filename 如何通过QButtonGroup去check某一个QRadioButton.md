@@ -8,3 +8,7 @@ You should do like that:
   // 也可以找到当前被check的那个按钮的id
   buttonGroup->checkedId();
 ```
+
+more:
+
+- [QButtonGroup](http://qt-project.org/doc/qt-4.8/qbuttongroup.html)
