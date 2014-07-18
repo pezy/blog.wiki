@@ -10,6 +10,7 @@ list << "one" << "two" << "three";
 // list: ["one","two","three"]
 ```
 - get value from list
+
 `at()` can be faster than operator[](), because it never causes a deep copy to occur.
 ```cpp
 for (int i=0; i<list.size(); ++i)
