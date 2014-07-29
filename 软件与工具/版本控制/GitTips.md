@@ -22,3 +22,26 @@ use `git config -l` can show all the configuration of your git.
 ```sh
     git config --global (or --system or --local) --unset-all http.proxy
 ```
+
+###git如何回滚？
+-------
+
+刚才一次误操作仍然心有余悸，本想图省事直接在网页上为blog的post branch增加一个文件夹和一个markdown文档，结果不知怎么搞得合并到主gh-pages分支上去了。结果主分支一下子空了许多。立刻掏出命令行，找回之。
+
+首先需要知道的是，你想回滚到哪一个提交版本？
+![commits list](https://db.tt/nfRAjY46)
+
+如图所示，右边那串字符就是你的commits id了。复制你要回滚的版本id。
+然后输入以下命令：
+```sh
+git reset --hard <tag/branch/commit id>
+```
+
+你会长舒一口气，至少硬盘上看，文件都回来了。
+然后你将这些修改重新commit覆盖服务器端版本即可。
+
+需要注意的是：本地branch为A，服务器端branch为B，请问如何正确的push?
+```sh
+git push origin A:B
+```
+这个冒号，可以理解为to的意思，from A **to** B.
