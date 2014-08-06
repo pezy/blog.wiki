@@ -14,6 +14,8 @@
 - [[C]]
 - [[DataBase]]
 - [Mac技巧](MacTips)
+- Linux
+    - [[yum]]
 - 软件与工具
     - [Git技巧](GitTips) 
     - [Visual Studio 技巧](VisualStudioTips)
