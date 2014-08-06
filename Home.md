@@ -16,7 +16,9 @@
 - [Mac技巧](MacTips)
 - Linux
     - [[yum]]
+    - [[sudo]]
     - [[Linux下代理设置方法]]
+
 
 - 软件与工具
     - [Git技巧](GitTips) 
