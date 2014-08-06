@@ -16,6 +16,8 @@
 - [Mac技巧](MacTips)
 - Linux
     - [[yum]]
+    - [[Linux下代理设置方法]]
+
 - 软件与工具
     - [Git技巧](GitTips) 
     - [Visual Studio 技巧](VisualStudioTips)
