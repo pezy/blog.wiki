@@ -11,8 +11,9 @@
             - [[QList]]
             - [[QMap]]
 
-- [[C]]
-- [[DataBase]]
+
+- [C语言](C)
+- [数据库](DataBase)
 - [Mac技巧](MacTips)
 - Linux
     - [[yum]]
