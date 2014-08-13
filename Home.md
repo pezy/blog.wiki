@@ -15,10 +15,12 @@
     - OpenGL
     - OpenSceneGraph
         - [[OSGTips]]
+        - [[OSGError]]
 
 - [C语言](C)
 - [数据库](DataBase)
 - [Mac技巧](MacTips)
+
 - Linux
     - [[yum]]
     - [[sudo]]
