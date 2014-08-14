@@ -56,3 +56,19 @@ group->addChild(mt.get());  // group is the osg::Group. osg::Node is also ok.
 - [Tips And Tricks](http://trac.openscenegraph.org/projects/osg/wiki/Support/TipsAndTricks)
 
 *Thanks them.*
+
+## QImage to osg::Image
+
+```cpp
+QImage& image = _qimages[i];
+unsigned char* data = image.bits();
+
+OSG_INFO<<"assignImage("<<i<<") image = "<<&image<<" size = ("<<image.width()<<","<<image.height()<<") data = "<<(void*)data<<std::endl;
+
+// _image is osg::observer_ptr<osg::Image>
+_image->setImage(image.width(), image.height(), 1,
+                     4, GL_RGBA, GL_UNSIGNED_BYTE,
+                     data, osg::Image::NO_DELETE, 1);
+```
+
+参考自：QGraphicsViewAdapter.assignImage of osgQt 源码。
