@@ -22,6 +22,7 @@
 - [Mac技巧](MacTips)
 
 - Linux
+    - [[shell]]
     - [[yum]]
     - [[sudo]]
     - [[Linux下代理设置方法]]
