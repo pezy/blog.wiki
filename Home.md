@@ -13,6 +13,7 @@
 
 - Graphic
     - OpenGL
+        - [[理解Primitive Mode]]
     - OpenSceneGraph
         - [[OSGTips]]
         - [[OSGError]]
