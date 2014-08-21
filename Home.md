@@ -10,6 +10,8 @@
         - Basic
             - [[QList]]
             - [[QMap]]
+        - UI
+            - [[QComboBox]]
 
 - Graphic
     - OpenGL
