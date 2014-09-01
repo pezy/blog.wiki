@@ -17,7 +17,7 @@
     - OpenGL
         - [[理解Primitive Mode]]
     - OpenSceneGraph
-        - [[osg::Quat]]
+        - [[osgText::Text在空间中的旋转]]
         - [[OSGTips]]
         - [[OSGError]]
 
