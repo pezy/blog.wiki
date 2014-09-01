@@ -17,6 +17,7 @@
     - OpenGL
         - [[理解Primitive Mode]]
     - OpenSceneGraph
+        - [[osg::Quat]]
         - [[OSGTips]]
         - [[OSGError]]
 
