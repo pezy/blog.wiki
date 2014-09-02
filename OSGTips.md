@@ -1,3 +1,18 @@
+## OSG 几个常用的环境变量
+
+使用OSG:
+- `OSGINCLUDE` : D:\OSG\include
+- `OSGLIB` : D:\OSG\lib
+
+使用OSG Examples:
+- `OSG_FILE_PATH` : D:\OSG\Data
+
+调试窗口，方便查看问题:
+- `OSG_NOTIFY_LEVEL` : [DEBUG](https://github.com/pezy/blog/wiki/OSGTips#osg-debug-mode)
+
+窗口化，防止死机，方便截图 :sweat: 
+- `OSG_WINDOW` : 80 80 800 400
+
 ##如何将osg::Group中的某个osg::Geode复制并平移，且渲染不同颜色？
 
 总体思路是在Group里增加一个MatrixTransform，实现平移操作。然后在MatrixTransform中对StateSet属性设置Material，在Material中就可以方便的设置Color了。
