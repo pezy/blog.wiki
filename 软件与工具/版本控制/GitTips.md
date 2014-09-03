@@ -45,3 +45,26 @@ git reset --hard <tag/branch/commit id>
 git push origin A:B
 ```
 这个冒号，可以理解为to的意思，from A **to** B.
+
+### Fork的repo拉取并合并主repo的步骤
+
+首先要先确定一下是否建立了主repo的远程源：
+```sh
+git remote -v
+```
+
+如果里面只能看到你自己的两个源(fetch 和 push)，那就需要添加主repo的源：
+```sh
+git remote add upstream URL
+git remote -v
+```
+
+然后你就能看到upstream了。
+
+如果想与主repo合并：
+
+```sh
+git fetch upstream
+git merge upstream/master
+```
+
