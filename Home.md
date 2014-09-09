@@ -26,6 +26,7 @@
 - [Mac技巧](MacTips)
 
 - Linux
+    - [[NAT方式下如何通过ssh连接VirtualBox中Linux]]
     - [[shell]]
     - [[yum]]
     - [[sudo]]
