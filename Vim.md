@@ -47,3 +47,18 @@
 ----
 参考资料：
 - [简明 Vim 练级攻略](http://coolshell.cn/articles/5426.html)
+
+##Vim 常用配置
+
+该部分配置皆放到~/.vimrc 中.
+
+###显示行号
+```sh
+set nu
+```
+###设置 Tab 长度
+```sh
+set tabstop=4
+set shiftwidth=4
+set expandtab
+```
