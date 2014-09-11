@@ -28,7 +28,7 @@
     - [[Vim]]
     - [[shell]]
     - [[yum]]
-    - [[sudo]] |
+    - [[sudo]]
     - [[NAT方式下如何通过ssh连接VirtualBox中Linux]]
     - [[Linux下代理设置方法]]
 
