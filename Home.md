@@ -17,7 +17,7 @@
     - OpenGL
         - [[理解Primitive Mode]]
     - OpenSceneGraph
-        - [[osgText::Text在空间中的旋转]]
+        - [[osgText在空间中的旋转]]
         - [[OSGTips]]
         - [[OSGError]]
 
@@ -35,8 +35,7 @@
 
 
 - 软件与工具
-    - [Git技巧](GitTips) 
+    - [Git技巧](GitTips)
     - [Visual Studio 技巧](VisualStudioTips)
     - [[图标制作]]
     - [[网页工具集]]
-
