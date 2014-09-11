@@ -1,1 +1,1 @@
-wiki © 2014 pezy
+wiki © 2014 pezy&trade;

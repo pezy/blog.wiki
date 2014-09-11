@@ -1,1 +1,1 @@
-pezy's wiki
+pezy&trade; wiki
