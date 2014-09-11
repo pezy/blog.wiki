@@ -3,7 +3,7 @@
 
 ##Programming
 - [[CppLinks]]
-    - [[STL]] |
+    - STL |
     [[如何使double转为string]] |
     [[如何正确清空vector]] |
     [[如何比较vector内容]] |
