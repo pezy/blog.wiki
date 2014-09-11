@@ -1,33 +1,42 @@
 ###C++
-- [CppLinks]
-- [STL]
-- [QtTips]
-- [Windows编程]
+- [[CppLinks]]
+- [[STL]]
+- [[QtTips]]
+- [[Windows编程]]
 - Qt
     - Basic
-        - [QList]
-        - [QMap]
+        - [[QList]]
+        - [[QMap]]
     - UI
-        - [QComboBox]
+        - [[QComboBox]]
+
 ###Graphic
 - OpenGL
-    - [理解Primitive Mode]
+    - [[理解Primitive Mode]]
 - OpenSceneGraph
-    - [osgText::Text在空间中的旋转]
-    - [OSGTips]
-    - OSGError
-###[C语言]
-###[数据库]
-###[Mac技巧]
+    - [[osgText::Text在空间中的旋转]]
+    - [[OSGTips]]
+    - [[OSGError]]
+
+###[[C语言]]
+
+###[[数据库]]
+
+###[[Mac技巧]]
+
 ###Linux
-- [Vim]
-- [NAT方式下如何通过ssh连接VirtualBox中的Linux]
-- [shell]
-- [yum]
-- [sudo]
-- [Linux下代理设置方法]
+- [[Vim]]
+- [[NAT方式下如何通过ssh连接VirtualBox中的Linux]]
+- [[shell]]
+- [[yum]]
+- [[sudo]]
+- [[Linux下代理设置方法]]
+
 ###软件与工具
-- [Git技巧]
-- [Visual Studio技巧]
-- [图标制作]
-- [网页工具集]
+- [[Git技巧]]
+- [[Visual Studio技巧]]
+- [[图标制作]]
+- [[网页工具集]]
+
+###石油专业
+- [[石油专业\钻井现场数据采集领域知识积累]]
