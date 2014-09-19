@@ -1,7 +1,7 @@
 #pezy's wiki
 
 ##Programming
-- [[CppLinks]]
+- [[CppLinks]] | [[CppBasic]]
     - STL |
     [[如何使double转为string]] |
     [[如何正确清空vector]] |
