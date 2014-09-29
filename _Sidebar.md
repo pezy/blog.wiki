@@ -11,6 +11,7 @@
     - [[QtTips]]
         - [[QList]]
         - [[QMap]]
+        - [[QPainter]]
         - [[QComboBox]]
         - [[如何通过QButtonGroup去check某一个QRadioButton]]
     - [[WindowsAPI]]
