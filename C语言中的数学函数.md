@@ -2,5 +2,5 @@
 
 ##特殊的宏
 
-FLT_EPSILON : The smallest x(float)  for which **1.0+x != 1.0.**
-DBL_EPSILON : The smallest x(double) for which **1.0+x != 1.0.**
+- FLT_EPSILON : The smallest x(float)  for which **1.0+x != 1.0.**
+- DBL_EPSILON : The smallest x(double) for which **1.0+x != 1.0.**
