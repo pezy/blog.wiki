@@ -43,6 +43,7 @@
 - [[VisualStudioTips]]
 - [[WebTools]]
 - [[WindowsTools]]
+- [[Mac OS下 Cpp 编译环境的搭建]]
 
 ###Petroleum
 - [[钻井现场数据采集领域知识积累]]
