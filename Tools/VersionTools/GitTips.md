@@ -73,17 +73,17 @@ Github 上常常有很多非常好的工具，如检测内存泄漏的，单元�
 
 下面以 Cache 为例：
 
-1. 添加submodule：
+- 添加submodule：
 ```sh
 git submodule add git@github.com:philsquared/Catch.git
 ```
-2. 更新submodule：
+- 更新submodule：
 ```sh
 # should init
 git submodule update --init
 git submodule update
 ```
-3. 查看状态：
+- 查看状态：
 ```sh
 git submodule status
 ```
