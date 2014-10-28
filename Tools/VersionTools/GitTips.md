@@ -68,3 +68,22 @@ git fetch upstream
 git merge upstream/master
 ```
 
+### 如何引入别人的repo
+Github 上常常有很多非常好的工具，如检测内存泄漏的，单元测试的。如何将这些工具引入到自己的 repo 目录里呢？
+
+下面以 Cache 为例：
+
+1. 添加submodule：
+```sh
+git submodule add git@github.com:philsquared/Catch.git
+```
+2. 更新submodule：
+```sh
+# should init
+git submodule update --init
+git submodule update
+```
+3. 查看状态：
+```sh
+git submodule status
+```
