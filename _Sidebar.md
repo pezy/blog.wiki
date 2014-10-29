@@ -8,6 +8,8 @@
         - [[如何清除string中的空白字符]]
         - [[如何让string包含空字符]]
         - [[自定义vector查找函数]]
+        - [[如何使vector中每个元素都加一]]
+        - [[如何连接两个vector]]
     - [[QtTips]]
         - [[QList]]
         - [[QMap]]
