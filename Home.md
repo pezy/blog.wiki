@@ -18,6 +18,7 @@
     [[QComboBox]] |
     [[如何通过QButtonGroup去check某一个QRadioButton]]
     - [[WindowsAPI]]
+    - [[读取文件]]
 - [[CLanguageTips]] | [[C语言清除字符串中的空字符]] | [[C语言中的数学函数]]
 - [OpenGL](http://www.opengl.org/) | [[理解Primitive Mode]]
     - [OpenSceneGraph](http://www.openscenegraph.org/) |
