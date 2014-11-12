@@ -43,6 +43,7 @@
 
 ###Tools
 - [[GitTips]]
+- [[GithubTips]]
 - [[VisualStudioTips]]
 - [[WebTools]]
 - [[WindowsTools]]
