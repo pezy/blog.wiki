@@ -87,3 +87,17 @@ git submodule update
 ```sh
 git submodule status
 ```
+
+## 发起一个pull request，我只想提交某一个commit怎么办？
+情景浮现：Cpp-Primer之前的章节被发现有Bug，可是我正在进行第七章的撰写，我不希望把这个半成品发给 @Mooophy，只想pull request给他Bug的修改。
+
+```sh
+# 新建一个branch来缓存origin repo
+git checkout -b upstream upstream/master
+# 只截取某一个commit，cherry-pick，真是个好名字
+git cherry-pick <SHA hash of commit>
+# 推送到origin repo就行了
+git push origin upstream
+```
+
+当然，这几步其实都是在自己的fork内"演练"。你还需要在Github上点一下 pull request 按钮。然后万事大吉啦。
