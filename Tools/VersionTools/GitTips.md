@@ -101,3 +101,8 @@ git push origin upstream
 ```
 
 当然，这几步其实都是在自己的fork内"演练"。你还需要在Github上点一下 pull request 按钮。然后万事大吉啦。
+
+## 删除远程分支
+```sh
+git push origin :del_branch_name
+```
