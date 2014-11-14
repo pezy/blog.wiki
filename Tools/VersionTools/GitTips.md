@@ -93,7 +93,7 @@ git submodule status
 
 ```sh
 # 新建一个branch来缓存origin repo
-git checkout -b upstream upstream/master
+git checkout -b upstream origin/master
 # 只截取某一个commit，cherry-pick，真是个好名字
 git cherry-pick <SHA hash of commit>
 # 推送到origin repo就行了
