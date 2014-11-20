@@ -112,3 +112,9 @@ git push origin upstream
 ```sh
 git push origin :del_branch_name
 ```
+
+## 该死的行尾空白，能否忽略？
+由于经常在Windows和Mac上切换，两个系统的行尾空白符却不同意，造成很多不必要的diff，去掉这该死的差别：
+```sh
+git stripspace < README.md
+```
