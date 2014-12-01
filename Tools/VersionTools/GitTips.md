@@ -118,3 +118,13 @@ git push origin :del_branch_name
 ```sh
 git stripspace < README.md
 ```
+
+## 完了，这个不该commit的，能取消吗？
+有时候会出现不想commit的东西给commit了，尤其是喜欢用`git commit -am`的人。如何会退？
+```sh
+git reset --soft HEAD~1
+# 可以重新调整
+# 如果你想直接用上次的log，可以这样：
+git commit -c ORIG_HEAD
+# 如果你连log都要改，请使用常规的commit
+```
