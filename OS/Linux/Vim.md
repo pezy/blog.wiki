@@ -62,3 +62,25 @@ set tabstop=4
 set shiftwidth=4
 set expandtab
 ```
+
+##Vim 的Cpp配置
+
+###使用google style风格的缩进: 
+
+1. 将[google.vim](http://www.vim.org/scripts/script.php?script_id=2636)放到 `~/.vim/indent` 中，并改名为 `cpp.vim`. 
+2. 然后在 `~/.vimrc` 中增加这句话：（打开 filetype 插件功能）
+```sh
+filetype plugin indent on
+```
+
+###使用clang_complete代码补全插件：
+
+1. 编译[clang_complete](https://github.com/Rip-Rip/clang_complete). 
+2. 将 plugin 目录整个拷贝到 `~/.vim` 目录下.
+3. 在 `~/.vimrc` 中增加这句话：
+```sh
+let s:clang_library_path='/Library/Developer/CommandLineTools/usr/lib'
+if isdirectory(s:clang_library_path)
+    let g:clang_library_path=s:clang_library_path
+endif
+```
