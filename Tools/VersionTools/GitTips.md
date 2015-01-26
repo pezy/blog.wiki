@@ -128,3 +128,9 @@ git reset --soft HEAD~1
 git commit -c ORIG_HEAD
 # 如果你连log都要改，请使用常规的commit
 ```
+
+## 修改远程地址
+
+```sh
+git remote set-url origin git://new.url.here
+```
