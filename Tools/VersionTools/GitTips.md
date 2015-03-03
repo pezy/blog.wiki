@@ -134,3 +134,9 @@ git commit -c ORIG_HEAD
 ```sh
 git remote set-url origin git://new.url.here
 ```
+
+## 快速查看冲突列表
+
+```sh
+git diff --name-only --diff-filter=U
+```
