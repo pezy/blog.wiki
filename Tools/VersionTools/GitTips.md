@@ -140,3 +140,12 @@ git remote set-url origin git://new.url.here
 ```sh
 git diff --name-only --diff-filter=U
 ```
+
+## 快速回滚到某历史版本
+
+```sh
+git reset --hard <old-commit-id>
+git push -f origin branch
+```
+
+Using this is dangerous in a collaborative environment: you're rewriting history.
