@@ -149,3 +149,17 @@ git push -f origin branch
 ```
 
 Using this is dangerous in a collaborative environment: you're rewriting history.
+
+## 查看提交历史中的 diff
+
+- 看单个文件的全部 diff:
+```sh
+git log --full-diff -p your_file_path
+```
+
+- 看最后两个历史 Commits 的 diff:
+```sh
+git log -p -2
+```
+
+see more at: http://git-scm.com/book/en/v2/Git-Basics-Viewing-the-Commit-History
