@@ -163,3 +163,15 @@ git log -p -2
 ```
 
 see more at: http://git-scm.com/book/en/v2/Git-Basics-Viewing-the-Commit-History
+
+## 如何处理 Windows 平台与 Unix/Linux 平台换行符的不一致带来的大量 diff?
+
+```sh
+git config --global core.autocrlf input
+# Configure Git on OS X or Linux to properly handle line endings
+
+git config --global core.autocrlf true
+# Configure Git on Windows to properly handle line endings
+```
+
+参考：https://help.github.com/articles/dealing-with-line-endings/#platform-all
