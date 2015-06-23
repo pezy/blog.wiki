@@ -175,3 +175,9 @@ git config --global core.autocrlf true
 ```
 
 参考：https://help.github.com/articles/dealing-with-line-endings/#platform-all
+
+## 如何将 .gitignore 里写过的后缀文件，强制 add?
+
+```sh
+git add --force my/ignore/file.foo
+```
