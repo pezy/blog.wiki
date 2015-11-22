@@ -2,6 +2,8 @@
 
     in.setCodec("UTF-8");
 
+[[qt-error]]
+
 ##[Mac OS]Could not resolve SDK path for 'macosx10.8'
 
 本机是10.9, 但目前最新的 Qt 5.3.2安装包默认的是10.8
