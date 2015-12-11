@@ -18,6 +18,7 @@
     [[QMap]] |
     [[QPainter]] |
     [[QComboBox]] |
+    [[QDialog]] |
     [[如何通过QButtonGroup去check某一个QRadioButton]]
     - [[WindowsAPI]]
     - [[读取文件]]
