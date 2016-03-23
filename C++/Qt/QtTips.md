@@ -28,3 +28,13 @@ QMAKE_MACOSX_DEPLOYMENT_TARGET = 10.9
 ----
 参考资料：
 - [qt mac osx 10.8 dyld: library not loaded…image not found](http://stackoverflow.com/questions/13611740/qt-mac-osx-10-8-dyld-library-not-loaded-image-not-found/13615557#13615557)
+
+## Getter and Setter Macro
+
+```cpp
+#define KE_PROPERTY_MEMBER(type, name) \
+	private: type m_##name; \
+	public: Q_PROPERTY(type name MEMBER m_##name) \
+	const type& Get##name() const { return m_##name; } \
+	void Set##name(const type& v) { setProperty(#name, QVariant::fromValue<type>(v)); }
+```
