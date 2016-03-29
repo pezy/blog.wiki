@@ -16,3 +16,11 @@
 > 属性管理器 -> 项目 -> 双击当前编译的版本(如`Microsoft.Cpp.x64.user`) -> 增加引用库里填写你需要的头文件路径.
 
 万事大吉, 看看那些红线是否已经消失?
+
+###自动构建
+
+```xml
+<PostBuildEvent>
+    <Command>xcopy "$(TargetDir)$(TargetName)$(TargetExt)" "TargetDir\" /F /R /Y /I</Command>
+</PostBuildEvent>
+```
