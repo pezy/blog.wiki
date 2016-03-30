@@ -181,3 +181,9 @@ git config --global core.autocrlf true
 ```sh
 git add --force my/ignore/file.foo
 ```
+
+## 远程有多个分支，我想将本地切换到远程的某一个分支该怎么做？
+
+```sh
+git checkout -b test origin/test
+```
