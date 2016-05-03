@@ -38,3 +38,26 @@ QMAKE_MACOSX_DEPLOYMENT_TARGET = 10.9
 	const type& Get##name() const { return m_##name; } \
 	void Set##name(const type& v) { setProperty(#name, QVariant::fromValue<type>(v)); }
 ```
+
+## How to define the processing order of the sub-project?
+
+```sh
+CONFIG += ordered
+```
+
+## 如何保证弹出的对话框永远保持一个?(单例状态)
+
+在父类窗口中记录该对话框对象的指针, 为了回收方便, 可直接定义为 `QPointer<QDialog>`.
+然后在弹出对话框的地方, 对该指针进行判断, 不存在, 则 `new` 一个出来, 如存在, 则 `show()`.
+
+```cpp
+// .h
+QPointer<QDialog> m_dialog;
+
+// .cpp
+if (m_dialog.isNull()) {
+    m_dialog = new QDialog;
+}
+
+m_dialog.show();
+```
