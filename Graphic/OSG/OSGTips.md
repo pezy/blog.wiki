@@ -64,6 +64,8 @@ group->addChild(mt.get());  // group is the osg::Group. osg::Node is also ok.
 
 可能需要重启电脑，再次运行OSG程序时，在CMD窗口中就可以看到日志信息了。
 
+**注意**: 在 OSG 与 Qt 结合的代码中, 使用 DEBUG 的 Mode 可能存在问题: 在程序退出时, 出现**指针越界错误**, 恰恰出现在 `osg::Notify` 类中. 这是由于该全局单例在 3D 窗口关闭时已经析构. 而在整个应用程序退出时, 仍有 context data 的对象需要析构, 析构时会调用早已不存在的 `osg::Notify` 单例. 造成 crash.
+
 -----
 
 参考资料：
