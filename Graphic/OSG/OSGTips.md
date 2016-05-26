@@ -89,3 +89,11 @@ _image->setImage(image.width(), image.height(), 1,
 ```
 
 参考自：QGraphicsViewAdapter.assignImage of osgQt 源码。
+
+## osg::Image to QImage
+
+```cpp
+QImage image(m_image->data(), width, height, pixelFormat == GL_RGB ? 3 : 4, QImage::Format_RGB32);
+image = image.mirrored(true, true);
+image.save(fileName, "png");
+```
