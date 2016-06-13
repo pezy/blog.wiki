@@ -61,3 +61,13 @@ if (m_dialog.isNull()) {
 
 m_dialog.show();
 ```
+
+## Qt: can't find -IGL
+- centos:
+```sh
+yum install mesa-libGL-devel
+```
+- ubuntu
+```sh
+sudo apt-get install libgl1-mesa-dev
+```
