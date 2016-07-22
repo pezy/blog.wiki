@@ -19,3 +19,9 @@ yum update vim-minimal
 yum install vim
 ```
 参考：[Transaction check error in installing vim?](http://unix.stackexchange.com/questions/119310/transaction-check-error-in-installing-vim)
+
+## 查询依赖包
+
+```shell
+rpm -ql package-name
+```
