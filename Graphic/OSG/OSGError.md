@@ -30,3 +30,16 @@ OK,上述过程皆完成后，可再次点击Configure，并点击Generate。重
 - [Compiling with Visual Studio](http://www.openscenegraph.org/index.php/documentation/platform-specifics/windows/37-visual-studio)
 
 *Thanks them.*
+
+##error LNK2001: unresolved external symbol "public: bool __cdecl osg::Object::getUserValue<int>
+
+这个居然仅仅是缺了一个头文件:
+
+```cpp
+#include <osg/ValueObject> 
+```
+
+很不解, 这明显是一个链接错误. 缺少头文件不是应该在编译期检查出来么...
+
+参考自: [Unresolved External on set/getUserValue](http://forum.openscenegraph.org/viewtopic.php?t=14760&view=next)
+
