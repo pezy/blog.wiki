@@ -71,3 +71,16 @@ yum install mesa-libGL-devel
 ```sh
 sudo apt-get install libgl1-mesa-dev
 ```
+
+## Linux上编译 Qt 动态链接库, 如何用后缀`d`标识 debug 版本?
+
+在 `.pro` 文件中做如下编辑:
+```
+CONFIG += debug_and_release
+
+CONFIG(debug, debug|release) {
+    TARGET = $$join(TARGET,,,d)
+}
+```
+
+注: `join(variable_name, glue, before, after)`
