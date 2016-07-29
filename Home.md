@@ -3,16 +3,11 @@
 ##Programming
 - [[CppLinks]] | [[CppBasic]]
     - STL |
-    [[如何使double转为string]] |
     [[如何正确清空vector]] |
     [[如何比较vector内容]] |
     [[如何清除string中的空白字符]] |
     [[如何让string包含空字符]] |
-    [[自定义vector查找函数]] |
-    [[如何使vector中每个元素都加一]] |
     [[如何连接两个vector]] |
-    [[如何在初始化二维vector的时候就给每一个元素赋值]] |
-    [[如何求vector中的最大值]] |
     [[十进制与二进制的互转]]
     - [[QtTips]] |
     [[QList]] |
@@ -44,8 +39,6 @@
 - [[VisualStudioTips]]
 - [[WebTools]]
 - [[WindowsTools]]
-- [[Mac OS下 Cpp 编译环境的搭建]]
-- [[MarkdownTips]]
 - [[Graphviz]]
 
 ##Petroleum
