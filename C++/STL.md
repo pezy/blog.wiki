@@ -1,37 +1,4 @@
-## 如何正确的清空vector
-
-`std::vector` 本身提供了`clear()` 方法，但是这只能清空容器中的内容，却无法释放占用的内存。
-经过早期C++程序员的摸索，找到一种折衷的方法：
-
-```cpp
-std::vector<int> new_vec;
-vec.swap(new_vec);
-```
-
-这种办法利用的是局部变量会在方法结束时被系统销毁，所以置换到`new_vec` 的内存就可以放心的交给系统了。
-但上述办法终究是一种丑陋的解决方案，在支持c++11 的编译器中我们可以考虑使用`shrink_to_fit()` 方法。
-以下是实例程序：
-
-```cpp
-#include <iostream>
-#include <vector>
- 
-int main()
-{
-    std::vector<int> v;
-    std::cout << "Default-constructed capacity is " << v.capacity() << '\n';
-    v.resize(100);
-    std::cout << "Capacity of a 100-element vector is " << v.capacity() << '\n';
-    v.clear();
-    std::cout << "Capacity after clear() is " << v.capacity() << '\n';
-    v.shrink_to_fit();
-    std::cout << "Capacity after shrink_to_fit() is " << v.capacity() << '\n';
-}
-```
-
-看看运行结果，将更有助于理解vector的内存机制。
-
-## 如何比较vector内容
+## compare two vectors
 
 不多说，见代码:
 
@@ -83,15 +50,7 @@ where v1 contains 5 and v3 contains 9
 
 若`v1` 与`v2` 相同，那么`location` 的`first` 和`second` 将分别指向`v1.end()` 和`v2.end()`。若遇到不同处，则分别指向其不同处的迭代器。
 
-## 如何连接两个vector
-
-```cpp
-std::vector<int> vec1 = {1,2,3};
-std::vector<int> vec2 = {4,5,6};
-vec1.insert(vec1.end(), vec2.begin(), vec2.end());
-```
-
-## 如何让string 包含空字符
+## 让string 包含空字符
 
 从套接字中接收的`buf` 往往是`unsigned char*` 类型，当把它赋值给`std::string` 的时候，往往会被默认截断。尤其是在`buf` 中存在空字符时。
 
@@ -104,7 +63,9 @@ std::string x("pq\0rs",5);  // 5 Characters as the input is now a char array wit
 
 这种方式叫做以`char` 数组的形式构造`std::string` 。而我们通常用的方式，其实是按照`C-String` 的方式构造`std::string`。
 
-##如何清除std::string中的所有空字符，如回车、空格、Tab键等？
+## 清除string中的所有空字符
+
+如回车、空格、Tab键等
 
 示例代码如下：
 
@@ -143,8 +104,6 @@ references: [C++ - Decimal to binary converting](http://stackoverflow.com/questi
 1. 读取全部文件到内存
 2. 解析内存字符串
 3. 释放内存
-
-## STL的方法
 
 仅记录常规步骤：
 ```cpp
