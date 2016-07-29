@@ -1,10 +1,4 @@
-###参考资料
-
------
-
-- [Git参考手册 - 提供最重要的命令索引](http://gitref.org/zh/index.html)
-
-###How to set proxy in windows git?
+## How to set proxy in windows git?
 
 -----
 
@@ -23,7 +17,7 @@ use `git config -l` can show all the configuration of your git.
     git config --global (or --system or --local) --unset-all http.proxy
 ```
 
-###git如何回滚？
+## git如何回滚？
 -------
 
 刚才一次误操作仍然心有余悸，本想图省事直接在网页上为blog的post branch增加一个文件夹和一个markdown文档，结果不知怎么搞得合并到主gh-pages分支上去了。结果主分支一下子空了许多。立刻掏出命令行，找回之。
@@ -46,7 +40,7 @@ git push origin A:B
 ```
 这个冒号，可以理解为to的意思，from A **to** B.
 
-### Fork的repo拉取并合并主repo的步骤
+## Fork的repo拉取并合并主repo的步骤
 
 首先要先确定一下是否建立了主repo的远程源：
 ```sh
@@ -68,7 +62,7 @@ git fetch upstream
 git merge upstream/master
 ```
 
-### 如何引入别人的repo
+## 如何引入别人的repo
 Github 上常常有很多非常好的工具，如检测内存泄漏的，单元测试的。如何将这些工具引入到自己的 repo 目录里呢？
 
 下面以 Cache 为例：
