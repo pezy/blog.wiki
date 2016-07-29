@@ -13,7 +13,7 @@
   - [[Qt]] |
     [读写文件时，如何定义字符编码](Qt#读写文件时，如何定义字符编码？如UTF-8) |
     [Could not resolve SDK path for 'macosx10.8'](Qt#[Mac OS]Could not resolve SDK path for 'macosx10.8') | 
-    [dyld: library not loaded](Qt#[Mac OS]dyld: library not loaded) |
+    [dyld: library not loaded](Qt#[Mac OS]dyld library not loaded) |
     [Getter and Setter Macro](Qt#Getter and Setter Macro) |
     [How to define the processing order of the sub-project](Qt#How to define the processing order of the sub-project?) |
     [如何保证弹出的对话框永远保持一个?(单例状态)](Qt#如何保证弹出的对话框永远保持一个?(单例状态)) |

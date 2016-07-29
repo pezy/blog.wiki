@@ -21,7 +21,7 @@ QMAKE_MACOSX_DEPLOYMENT_TARGET = 10.9
 - [Qt5 on OSX 10.6](http://stackoverflow.com/a/25903719/1155235)
 - [Qt5 Target conditionals not found](http://stackoverflow.com/a/25962088/1155235)
 
-##[Mac OS]dyld: library not loaded…image not found
+##[Mac OS]dyld library not loaded
 
 解决方案：在 Qt Creator 里面设置环境变量 `DYLD_LIBRARY_PATH`，把 dylib 所在路径设置上。
 
@@ -62,7 +62,7 @@ if (m_dialog.isNull()) {
 m_dialog.show();
 ```
 
-## Qt: can't find -IGL
+## can't find -IGL
 - centos:
 ```sh
 yum install mesa-libGL-devel
