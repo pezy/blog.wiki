@@ -23,10 +23,11 @@
     - [[OSG]] |
       [常用的环境变量](OSG#常用的环境变量) |
       [copy and move geode with different colors](OSG#copy-and-move-geode-with-different-colors) | 
-      [OSG Debug Mode](OSG#OSG-Debug-Mode) |
-      [QImage to osg::Image](OSG#QImage-to-osgImage) |
-      [osg::Image to QImage](OSG#osgImage-to-Image) |
-      [为osgText::Text设置旋转](OSG#为osgTextText设置旋转) 
+      [OSG Debug Mode](OSG#osg-debug-mode) |
+      [QImage to osg::Image](OSG#qimage-to-osgimage) |
+      [osg::Image to QImage](OSG#osgimage-to-image) |
+      [Warning: Could not find plugin to read objects from file ...\fonts\arial.ttf](OSG#warning-could-not-find-plugin-to-read-objects-from-file-fontsarialttf) |
+      [为osgText::Text设置旋转](OSG#为osgtexttext设置旋转) 
 
 ##OS
 - [[MacTips]]
