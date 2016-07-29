@@ -7,13 +7,13 @@
     [清除string中的所有空字符](STL#清除string中的所有空字符) |
     [让string包含空字符](STL#让string包含空字符) |
     [十进制与二进制的互转](STL#十进制与二进制的互转) |
-    [读取文件](STL#读取文件)
+    [读取文件的基本方法](STL#读取文件的基本方法)
   - [[Qt]] |
-    [Getter and Setter Macro](Qt#Getter and Setter Macro) |
+    [Getter and Setter Macro](Qt#getter and setter macro) |
     [如何保证弹出的对话框仅保持一个](Qt#如何保证弹出的对话框仅保持一个) |
-    [QPainter painter(this)的作用](Qt#QPainter painter(this)的作用) |
-    [QDialog的关闭事件](Qt#QDialog的关闭事件) | 
-    [check某一个QRadioButton](Qt#check特定QRadioButton)
+    [QPainter painter(this)的作用](Qt#qpainter painterthis的作用) |
+    [QDialog的关闭事件](Qt#qdialog的关闭事件) | 
+    [check某一个QRadioButton](Qt#check特定qradiobutton)
   - [[WindowsAPI]]
 
 - [C](C) | [日期格式处理](C#日期格式处理) |[数学方法](C#数学方法) | [特殊的宏](C#特殊的宏) | [C语言清除字符串中的空字符](C#清除字符串中的空字符)

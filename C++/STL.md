@@ -50,7 +50,7 @@ where v1 contains 5 and v3 contains 9
 
 若`v1` 与`v2` 相同，那么`location` 的`first` 和`second` 将分别指向`v1.end()` 和`v2.end()`。若遇到不同处，则分别指向其不同处的迭代器。
 
-## 让string 包含空字符
+## 让string包含空字符
 
 从套接字中接收的`buf` 往往是`unsigned char*` 类型，当把它赋值给`std::string` 的时候，往往会被默认截断。尤其是在`buf` 中存在空字符时。
 
@@ -97,7 +97,7 @@ unsigned long decimal = std::bitset<8>(binary).to_ulong(); // 128
 
 references: [C++ - Decimal to binary converting](http://stackoverflow.com/questions/22746429/c-decimal-to-binary-converting)
 
-## 读取文件
+## 读取文件的基本方法
 
 对于小于2G的文件，都可以考虑下述解决思路：
 

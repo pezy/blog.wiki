@@ -13,7 +13,7 @@
 窗口化，防止死机，方便截图 :sweat: 
 - `OSG_WINDOW` : 80 80 800 400
 
-##如何将osg::Group中的某个osg::Geode复制并平移，且渲染不同颜色？
+## copy and move geode with different colors
 
 总体思路是在Group里增加一个MatrixTransform，实现平移操作。然后在MatrixTransform中对StateSet属性设置Material，在Material中就可以方便的设置Color了。
 
@@ -130,38 +130,6 @@ OK,上述过程皆完成后，可再次点击Configure，并点击Generate。重
 - [Compiling with Visual Studio](http://www.openscenegraph.org/index.php/documentation/platform-specifics/windows/37-visual-studio)
 
 *Thanks them.*
-
-##error LNK2001: unresolved external symbol "public: bool __cdecl osg::Object::getUserValue<int>
-
-这个居然仅仅是缺了一个头文件:
-
-```cpp
-#include <osg/ValueObject> 
-```
-
-很不解, 这明显是一个链接错误. 缺少头文件不是应该在编译期检查出来么...
-
-参考自: [Unresolved External on set/getUserValue](http://forum.openscenegraph.org/viewtopic.php?t=14760&view=next)
-
-osg::Quat
--------
-
-这个东西主要用于旋转，但是用法上颇让人费解。首先它的含义是：[四元数](http://zh.wikipedia.org/zh/%E5%9B%9B%E5%85%83%E6%95%B0%E4%B8%8E%E7%A9%BA%E9%97%B4%E6%97%8B%E8%BD%AC)。这个数学含义看起来比较吓人，所以放出链接，但不深究。关键咱们要知道它是如何影响旋转的。
-
-常规写法：
-```cpp
-///> Quat (value_type angle, const Vec3d &axis)
-osg::ref_ptr<osg::Quat> pQuat = new osg::Quat(osg::inDegrees(90.f), osg::Vec3(0, 1, 0));
-```
-
-可以看到，它是由**角度** + **向量轴**决定的。
-
-这里有两个点要注意：
-
-1. 向量轴必须为单位长度的向量(vec3).
-2. 其含义代表的是: 绕着向量轴，逆时针旋转某个角度。
-
-![rotation](https://db.tt/azZhjX2s)
 
 为osgText::Text设置旋转
 ------
