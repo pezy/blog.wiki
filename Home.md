@@ -11,7 +11,7 @@
   - [[Qt]] |
     [Getter and Setter Macro](Qt#getter and setter macro) |
     [如何保证弹出的对话框仅保持一个](Qt#如何保证弹出的对话框仅保持一个) |
-    [QPainter painter(this)的作用](Qt#qpainter painterthis的作用) |
+    [QPainter painter(this)的作用](Qt#qpainter-painterthis的作用) |
     [QDialog的关闭事件](Qt#qdialog的关闭事件) | 
     [check某一个QRadioButton](Qt#check特定qradiobutton)
   - [[WindowsAPI]]
@@ -20,14 +20,13 @@
 
 - Graphic 
     - [[OpenGL]] | [理解Primitive Mode](OpenGL#理解Primitive Mode)
-    - [[OSG]] | [常用的环境变量](OSG#常用的环境变量) |
+    - [[OSG]] |
       [常用的环境变量](OSG#常用的环境变量) |
-      [copy and move geode with different colors](OSG#copy and move geode with different colors) | 
-      [OSG Debug Mode](OSG#OSG Debug Mode) |
-      [QImage to osg::Image](OSG#QImage to osg::Image) |
-      [osg::Image to QImage](OSG#osg::Image to Image) |
-      [Warning: Could not find plugin to read objects from file ...\fonts\arial.ttf](OSG#Warning: Could not find plugin to read objects from file ...\fonts\arial.ttf) |
-      [为osgText::Text设置旋转](OSG#为osgText::Text设置旋转) 
+      [copy and move geode with different colors](OSG#copy-and-move-geode-with-different-colors) | 
+      [OSG Debug Mode](OSG#OSG-Debug-Mode) |
+      [QImage to osg::Image](OSG#QImage-to-osgImage) |
+      [osg::Image to QImage](OSG#osgImage-to-Image) |
+      [为osgText::Text设置旋转](OSG#为osgTextText设置旋转) 
 
 ##OS
 - [[MacTips]]
