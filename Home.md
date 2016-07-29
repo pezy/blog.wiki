@@ -2,13 +2,13 @@
 
 ##Programming
 - [[CppLinks]] | [[CppBasic]]
-    - STL |
-    [[如何正确清空vector]] |
-    [[如何比较vector内容]] |
-    [[如何清除string中的空白字符]] |
-    [[如何让string包含空字符]] |
-    [[如何连接两个vector]] |
-    [[十进制与二进制的互转]]
+    - [[STL]] |
+    [如何正确清空vector](STL#如何正确清空vector) |
+    [如何比较vector内容](STL#如何比较vector内容) |
+    [如何清除string中的空白字符](STL#如何清除string中的空白字符) |
+    [如何让string包含空字符](STL#如何让string包含空字符) |
+    [如何连接两个vector](STL#如何连接两个vector) |
+    [十进制与二进制的互转](STL#十进制与二进制的互转)
     - [[QtTips]] |
     [[QList]] |
     [[QMap]] |
