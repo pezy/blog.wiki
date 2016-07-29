@@ -44,7 +44,7 @@
   - [[shell]]
 
 ##Others
-- [[DB]] | [ADO](DB#ado) | [ODBC](DB#odbc) | [SQL Server](DB#sql-server) | [SQlite](DB#sqlite)
+- [DB](DB) | [ADO](DB#ado) | [ODBC](DB#odbc) | [SQL Server](DB#sql-server) | [SQlite](DB#sqlite)
 - [[Git]] |
   [How to set proxy in windows git?](Git##how-to-set-proxy-in-windows-git) |
   [git如何回滚](Git#git如何回滚) |
