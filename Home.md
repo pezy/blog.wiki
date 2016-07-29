@@ -19,20 +19,27 @@
 - [C](C) | [日期格式处理](C#日期格式处理) |[数学方法](C#数学方法) | [特殊的宏](C#特殊的宏) | [C语言清除字符串中的空字符](C#清除字符串中的空字符)
 
 - Graphic 
-    - [[OpenGL]] | [理解Primitive Mode](OpenGL#理解Primitive Mode)
-    - [[OSG]] |
-      [常用的环境变量](OSG#常用的环境变量) |
-      [copy and move geode with different colors](OSG#copy-and-move-geode-with-different-colors) | 
-      [OSG Debug Mode](OSG#osg-debug-mode) |
-      [QImage to osg::Image](OSG#qimage-to-osgimage) |
-      [osg::Image to QImage](OSG#osgimage-to-image) |
-      [Warning: Could not find plugin to read objects from file ...\fonts\arial.ttf](OSG#warning-could-not-find-plugin-to-read-objects-from-file-fontsarialttf) |
-      [为osgText::Text设置旋转](OSG#为osgtexttext设置旋转) 
+  - [[OpenGL]] | [理解Primitive Mode](OpenGL#理解Primitive Mode)
+  - [[OSG]] |
+    [常用的环境变量](OSG#常用的环境变量) |
+    [copy and move geode with different colors](OSG#copy-and-move-geode-with-different-colors) | 
+    [OSG Debug Mode](OSG#osg-debug-mode) |
+    [QImage to osg::Image](OSG#qimage-to-osgimage) |
+    [osg::Image to QImage](OSG#osgimage-to-image) |
+    [Warning: Could not find plugin to read objects from file ...\fonts\arial.ttf](OSG#warning-could-not-find-plugin-to-read-objects-from-file-fontsarialttf) |
+    [为osgText::Text设置旋转](OSG#为osgtexttext设置旋转) 
 
 ##OS
-- [[MacTips]]
-- Linux | [[Vim]] | [[shell]] | [[yum]] | [[sudo]] |
-  [[NAT方式下如何通过ssh连接VirtualBox中Linux]] | [[Linux下代理设置方法]]
+- [[Mac]]
+- [[Linux]] |
+  ["Cannot retrieve metalink for repository: fedora/20/x86_64"](Linux#cannot-retrieve-metalink-for-repository-fedora20x86_64) |
+  ["Transaction check error:" in installing vim?](Linux#transaction-check-error-in-installing-vim) |
+  [查询依赖包](Linux#查询依赖包) |
+  [Linux下代理设置方法](Linux#linux下代理设置方法) |
+  [sudo - "user is not in the sudoers file"?](Linux#sudo-user-is-not-in-the-sudoers-file) |
+  [NAT方式下如何通过ssh连接VirtualBox中Linux](Linux#nat方式下如何通过ssh连接virtualBox中linux)
+  - [[Vim]]
+  - [[shell]]
 
 ##Data
 - [[DataBaseTips]]
