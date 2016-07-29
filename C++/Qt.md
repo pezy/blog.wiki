@@ -84,3 +84,42 @@ CONFIG(debug, debug|release) {
 ```
 
 注: `join(variable_name, glue, before, after)`
+
+##为啥在 paintEvent 里面上来就要写一句 QPainter painter(this); , 其作用是什么?
+
+答: 这调用了`QPainter`的构造方法, 并声明了一个局部的painter对象, 构造方法将会调用`begin()`，并在析构的时候自动调用`end()`.
+所以:
+```cpp
+QPainter painter(this);
+painter.drawLine(...);
+```
+相当于:
+```cpp
+QPainter painter;
+painter.begin(this);
+painter.drawLine(...);
+painter.end();
+```
+
+## `QDialog` 的关闭事件
+
+我们知道对于 `QMainWindow` 来说, 很自然的重载 `closeEvent` 即可, 但对于 `QDialog` 来说, 重载这个却并无法捕捉, "x" 的点击, close 按钮的点击事件.
+
+对于 `QDialog`, 需要重载 `reject`. 虽然有点怪怪的, 但无论是右上角的 "x", 还是 close 按钮事件, 都会在这个 `reject` 槽函数中被捕捉.
+
+## 如何通过QButtonGroup去check某一个QRadioButton
+
+You should do like that:
+
+```cpp
+  // 为button在group里面编上号。
+  buttonGroup->setId(button1,1);
+  // 然后就可以通过id找到button了
+  buttonGroup->button(1)->setChecked(true);
+  // 也可以找到当前被check的那个按钮的id
+  buttonGroup->checkedId();
+```
+
+more:
+
+- [QButtonGroup](http://qt-project.org/doc/qt-4.8/qbuttongroup.html)

@@ -1,3 +1,6 @@
+理解Primitive Mode
+-----
+
 ![Mode](https://db.tt/rwiYycik)
 
 -------
