@@ -1,16 +1,22 @@
+# OSG
+
 ## 常用的环境变量
 
 使用OSG:
+
 - `OSGINCLUDE` : D:\OSG\include
 - `OSGLIB` : D:\OSG\lib
 
 使用OSG Examples:
+
 - `OSG_FILE_PATH` : D:\OSG\Data
 
 调试窗口，方便查看问题:
+
 - `OSG_NOTIFY_LEVEL` : [DEBUG](https://github.com/pezy/blog/wiki/OSGTips#osg-debug-mode)
 
-窗口化，防止死机，方便截图 :sweat: 
+窗口化，防止死机，方便截图 :sweat:
+
 - `OSG_WINDOW` : 80 80 800 400
 
 ## copy and move geode with different colors
@@ -45,14 +51,12 @@ mt->setStateSet(stateset);
 group->addChild(mt.get());  // group is the osg::Group. osg::Node is also ok.
 ```
 
-----
+-----
 
 参考资料：
 
 - [osgscribe example](http://trac.openscenegraph.org/projects/osg//browser/OpenSceneGraph/trunk/examples/osgscribe/osgscribe.cpp)
 - [this post](http://forum.openscenegraph.org/viewtopic.php?t=9323)
-
-*Thanks them.*
 
 ## OSG Debug Mode
 
@@ -71,8 +75,6 @@ group->addChild(mt.get());  // group is the osg::Group. osg::Node is also ok.
 参考资料：
 
 - [Tips And Tricks](http://trac.openscenegraph.org/projects/osg/wiki/Support/TipsAndTricks)
-
-*Thanks them.*
 
 ## QImage to osg::Image
 
@@ -122,17 +124,14 @@ image.save(fileName, "png");
 
 OK,上述过程皆完成后，可再次点击Configure，并点击Generate。重新打开相应的项目，再次编译即可。
 
-------
+-----
 
 参考资料：
 
 - [Building from CMAKE on Windows - missing PNG_PNG_INCLUDE_DIR](http://forum.openscenegraph.org/viewtopic.php?t=1850)
 - [Compiling with Visual Studio](http://www.openscenegraph.org/index.php/documentation/platform-specifics/windows/37-visual-studio)
 
-*Thanks them.*
-
-为osgText::Text设置旋转
-------
+## 为osgText::Text设置旋转
 
 使用`void setRotation(const osg::Quat &quat)`方法。
 
@@ -140,7 +139,8 @@ OK,上述过程皆完成后，可再次点击Configure，并点击Generate。重
 
 不要以为你之前设置了`setAxisAlignment (AxisAlignment axis)`，就以为从这个平面开始旋转。看源码可以知道，该方法内部使用的也是`setRotation`方法。
 
-----
+-----
+
 参考资料
 
 - [OSG中表征旋转的四元组的问题](http://115.29.176.208/forum.php?mod=viewthread&tid=423&page=1&_dsign=c9ed27f4)
