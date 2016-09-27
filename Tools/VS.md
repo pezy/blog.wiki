@@ -24,3 +24,8 @@
     <Command>xcopy "$(TargetDir)$(TargetName)$(TargetExt)" "TargetDir\" /F /R /Y /I</Command>
 </PostBuildEvent>
 ```
+
+## VS2015下Qt插件无法新建项目
+
+可能会报出: "Cannot instantiate QtProjectEngine Object!" 的错误.
+原因可能是: Qt Options 中, Default Qt/Win version 的版本为空, 或版本选择是错误的.(如我遇到的就是, 明明用的是 msvc2015_64, 但选择为 msvc2013_64 了. 肉眼挺难看出来的.)
