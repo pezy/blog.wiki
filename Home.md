@@ -15,7 +15,7 @@
 ## 2-OS
 
 - Linux
-  - [[Linux]] | [["Cannot retrieve metalink for repository: fedora/20/x86_64"|Linux#cannot-retrieve-metalink-for-repository-fedora20x8664]] | [["Transaction check error:" in installing vim|Linux#transaction-check-error-in-installing-vim]] | [[查询依赖包|Linux#查询依赖包]] | [[Linux下代理设置方法|Linux#linux下代理设置方法]] | [[sudo - "user is not in the sudoers file"|Linux#sudo--user-is-not-in-the-sudoers-file]] | [[Allow root to run any commands anywhere|Linux#allow-root-to-run-any-commands-anywhere]] | [[NAT方式下如何通过ssh连接VirtualBox中Linux|Linux#nat方式下如何通过ssh连接virtualbox中linux]]
+  - [[Linux]] | [["Cannot retrieve metalink for repository: fedora/20/x86_64"|Linux#cannot-retrieve-metalink-for-repository-fedora20x86_64]] | [["Transaction check error:" in installing vim|Linux#transaction-check-error-in-installing-vim]] | [[查询依赖包|Linux#查询依赖包]] | [[Linux下代理设置方法|Linux#linux下代理设置方法]] | [[sudo - "user is not in the sudoers file"|Linux#sudo---user-is-not-in-the-sudoers-file]] | [[Allow root to run any commands anywhere|Linux#allow-root-to-run-any-commands-anywhere]] | [[NAT方式下如何通过ssh连接VirtualBox中Linux|Linux#nat方式下如何通过ssh连接virtualbox中linux]]
   - [[shell]] | [[基本知识|shell#基本知识]] | [[常用命令|shell#常用命令]]
   - [[Vim]] | [[Vim 常用快捷键|Vim#vim-常用快捷键]] | [[Vim 常用配置|Vim#vim-常用配置]] | [[Vim 的Cpp配置|Vim#vim-的cpp配置]]
 - [[Mac]] | [[修改终端中计算机名称|Mac#修改终端中计算机名称]] | [[清除右键菜单中“打开方式”列表里的重复项：|Mac#清除右键菜单中“打开方式”列表里的重复项：]]

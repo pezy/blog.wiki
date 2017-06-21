@@ -5,16 +5,15 @@ wiki.py - Generate Home.md from the wiki directory.
 
 import os
 import re
-import string
+from string import punctuation
 
 
 def get_md_h2(origin, md_entry):
     md = open(md_entry.path, 'r', encoding='utf-8')
     h2 = re.compile(r'^## (.+)', re.M)
     for header in h2.findall(md.read()):
-        link = header.lower()
-        link = ''.join(c for c in link if c not in set(string.punctuation))
-        link = link.replace(' ', '-')
+        link = header.lower().replace(' ', '-')
+        link = ''.join(c for c in link if c not in set(punctuation)-set('-_'))
         origin.write(' | [[%s|%s#%s]]' % (header, md_entry.name[:-3], link))
 
 
