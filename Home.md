@@ -1,34 +1,30 @@
-# pezy's wiki
+## 0-Programming Language
 
-## DataBase
+- C++
+    -[[Cpp]] | [[Qt]] | [[STL]] | [[WindowsAPI]]
 
-[[DB]]
+-[[C]]
 
-## Graphic
+## 1-Graphic
 
-[[OpenGL]] | [[OSG]]
+-[[OpenGL]] | [[OSG]]
 
-## OS
+## 2-OS
 
-### Linux
+- Linux
+    -[[Linux]] | [[shell]] | [[Vim]]
 
-[[Linux]] | [[shell]] | [[Vim]]
+-[[Mac]]
 
-[[Mac]]
+## 3-DataBase
 
-## Petroleum
+-[[DB]]
 
-[[钻井现场数据采集领域知识积累]]
+## 4-Tools
 
-## ProgrammingLanguage
+-[[Git]] | [[Github]] | [[Graphviz]] | [[VS]]
 
-### C++
+## 5-Petroleum
 
-[[Cpp]] | [[Qt]] | [[STL]] | [[WindowsAPI]]
-
-[[C]]
-
-## Tools
-
-[[Git]] | [[Github]] | [[Graphviz]] | [[VS]]
+-[[钻井现场数据采集领域知识积累]]
 
