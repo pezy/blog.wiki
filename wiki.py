@@ -4,6 +4,18 @@ wiki.py - Generate Home.md from the wiki directory.
 '''
 
 import os
+import re
+import string
+
+
+def get_md_h2(origin, md_entry):
+    md = open(md_entry.path, 'r', encoding='utf-8')
+    h2 = re.compile(r'^## (.+)', re.M)
+    for header in h2.findall(md.read()):
+        link = header.lower()
+        link = ''.join(c for c in link if c not in set(string.punctuation))
+        link = link.replace(' ', '-')
+        origin.write(' | [[%s|%s#%s]]' % (header, md_entry.name[:-3], link))
 
 
 def search_wiki(file_obj, cur_folder, pre='-'):
@@ -12,7 +24,9 @@ def search_wiki(file_obj, cur_folder, pre='-'):
             file_obj.write('%s %s\n' % (pre, entry.name))
             search_wiki(file_obj, entry.path, ' '*2 + pre)
         if entry.is_file():
-            file_obj.write('%s [[%s]]\n' % (pre, entry.name[:-3]))
+            file_obj.write('%s [[%s]]' % (pre, entry.name[:-3]))
+            get_md_h2(file_obj, entry)
+            file_obj.write('\n')
 
 with open('Home.md', 'w', encoding='utf-8') as home:
     for item in os.scandir():
