@@ -1,14 +1,6 @@
 # pezy's wiki
 
-## C
-
-[[C]]
-
-## C++
-
-[[Cpp]] | [[Qt]] | [[STL]] | [[WindowsAPI]]
-
-## DB
+## DataBase
 
 [[DB]]
 
@@ -27,6 +19,14 @@
 ## Petroleum
 
 [[钻井现场数据采集领域知识积累]]
+
+## ProgrammingLanguage
+
+### C++
+
+[[Cpp]] | [[Qt]] | [[STL]] | [[WindowsAPI]]
+
+[[C]]
 
 ## Tools
 
