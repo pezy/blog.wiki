@@ -1,9 +1,3 @@
-理解Primitive Mode
------
+## 理解Primitive Mode
 
-![Mode](https://db.tt/rwiYycik)
-
--------
-参考资料：
-
-- [glBegin doc](https://www.opengl.org/sdk/docs/man2/xhtml/glBegin.xml)
+![image](https://user-images.githubusercontent.com/1147451/27368408-ed21006e-5684-11e7-9a18-2fbf6264d5a3.png)

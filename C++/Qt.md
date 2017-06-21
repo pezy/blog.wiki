@@ -2,10 +2,10 @@
 
 ```cpp
 #define KE_PROPERTY_MEMBER(type, name) \
-	private: type m_##name; \
-	public: Q_PROPERTY(type name MEMBER m_##name) \
-	const type& Get##name() const { return m_##name; } \
-	void Set##name(const type& v) { setProperty(#name, QVariant::fromValue<type>(v)); }
+  private: type m_##name; \
+  public: Q_PROPERTY(type name MEMBER m_##name) \
+  const type& Get##name() const { return m_##name; } \
+  void Set##name(const type& v) { setProperty(#name, QVariant::fromValue<type>(v)); }
 ```
 
 ## 如何保证弹出的对话框仅保持一个
@@ -29,11 +29,14 @@ m_dialog.show();
 
 答: 这调用了`QPainter`的构造方法, 并声明了一个局部的painter对象, 构造方法将会调用`begin()`，并在析构的时候自动调用`end()`.
 所以:
+
 ```cpp
 QPainter painter(this);
 painter.drawLine(...);
 ```
+
 相当于:
+
 ```cpp
 QPainter painter;
 painter.begin(this);

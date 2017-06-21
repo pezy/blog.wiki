@@ -6,11 +6,11 @@
 #include <iostream>
 using std::cout;
 using std::endl;
- 
+
 #include <algorithm>
 #include <vector>
 #include <iterator>
- 
+
 int main()
 {
    int a1[ 10 ] = { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 };
@@ -19,28 +19,28 @@ int main()
    std::vector< int > v2( a1, a1 + 10 );
    std::vector< int > v3( a2, a2 + 10 );
    std::ostream_iterator< int > output( cout, " " );
- 
+
    cout << "Vector v1 contains: ";
    std::copy( v1.begin(), v1.end(), output );
    cout << "\nVector v2 contains: ";
    std::copy( v2.begin(), v2.end(), output );
    cout << "\nVector v3 contains: ";
    std::copy( v3.begin(), v3.end(), output );
- 
+
    std::pair< std::vector< int >::iterator, std::vector< int >::iterator > location;
- 
+
    location = std::mismatch( v1.begin(), v1.end(), v3.begin() );
    cout << "\nThere is a mismatch between v1 and v3 at location "
       << ( location.first - v1.begin() ) << "\nwhere v1 contains "
       << *location.first << " and v3 contains " << *location.second;
- 
+
    return 0;
 }
 ```
 
 输出结果:
 
-```
+```sh
 Vector v1 contains: 1 2 3 4 5 6 7 8 9 10
 Vector v2 contains: 1 2 3 4 5 6 7 8 9 10
 Vector v3 contains: 1 2 3 4 9 6 7 8 9 10
@@ -102,10 +102,11 @@ references: [C++ - Decimal to binary converting](http://stackoverflow.com/questi
 对于小于2G的文件，都可以考虑下述解决思路：
 
 1. 读取全部文件到内存
-2. 解析内存字符串
-3. 释放内存
+1. 解析内存字符串
+1. 释放内存
 
 仅记录常规步骤：
+
 ```cpp
 #include <iostream>
 #include <fstream>
@@ -131,7 +132,7 @@ int main()
     }
 
     return 0;
-} 
+}
 ```
 
 -----

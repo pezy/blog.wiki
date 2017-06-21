@@ -1,6 +1,6 @@
-##Vim 常用快捷键
+## Vim 常用快捷键
 
-###基本操作(会这个基本就可以使用Vim了)
+### 基本操作(会这个基本就可以使用Vim了)
 
 - `i` 进入**Insert**模式，`ESC`退回**Normal**模式。
 - `x` 删除当前字符
@@ -10,7 +10,7 @@
 - `p` 粘贴
 - `u` 回退操作
 
-###加强操作(只是为了更方便)
+### 加强操作(只是为了更方便)
 
 插入：
 
@@ -45,39 +45,46 @@
 - `:bn` 切换到下一个打开的文件
 
 ----
+
 参考资料：
+
 - [简明 Vim 练级攻略](http://coolshell.cn/articles/5426.html)
 
-##Vim 常用配置
+## Vim 常用配置
 
 该部分配置皆放到~/.vimrc 中.
 
-###显示行号
+### 显示行号
+
 ```sh
 set nu
 ```
-###设置 Tab 长度
+
+### 设置 Tab 长度
+
 ```sh
 set tabstop=4
 set shiftwidth=4
 set expandtab
 ```
 
-##Vim 的Cpp配置
+## Vim 的Cpp配置
 
-###使用google style风格的缩进: 
+### 使用google style风格的缩进
 
-1. 将[google.vim](http://www.vim.org/scripts/script.php?script_id=2636)放到 `~/.vim/indent` 中，并改名为 `cpp.vim`. 
-2. 然后在 `~/.vimrc` 中增加这句话：（打开 filetype 插件功能）
+1. 将[google.vim](http://www.vim.org/scripts/script.php?script_id=2636)放到 `~/.vim/indent` 中，并改名为 `cpp.vim`.
+1. 然后在 `~/.vimrc` 中增加这句话：（打开 filetype 插件功能）
+
 ```sh
 filetype plugin indent on
 ```
 
-###使用clang_complete代码补全插件：
+### 使用clang_complete代码补全插件：
 
-1. 编译[clang_complete](https://github.com/Rip-Rip/clang_complete). 
-2. 将 plugin 目录整个拷贝到 `~/.vim` 目录下.
-3. 在 `~/.vimrc` 中增加这句话：
+1. 编译[clang_complete](https://github.com/Rip-Rip/clang_complete).
+1. 将 plugin 目录整个拷贝到 `~/.vim` 目录下.
+1. 在 `~/.vimrc` 中增加这句话：
+
 ```sh
 let s:clang_library_path='/Library/Developer/CommandLineTools/usr/lib'
 if isdirectory(s:clang_library_path)

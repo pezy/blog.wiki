@@ -1,1 +1,2 @@
-wiki © 2016 pezy&trade;
+**pezy's wiki**
+[[Home]] | [devnotes](http://devnotes.org) | Copyright &copy; 2013-2017 pezy
