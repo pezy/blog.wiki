@@ -1,30 +1,30 @@
 ## 0-Programming Language
 
 - C++
-    -[[Cpp]] | [[Qt]] | [[STL]] | [[WindowsAPI]]
+  - [[Cpp]] | [[Qt]] | [[STL]] | [[WindowsAPI]]
 
--[[C]]
+- [[C]]
 
 ## 1-Graphic
 
--[[OpenGL]] | [[OSG]]
+- [[OpenGL]] | [[OSG]]
 
 ## 2-OS
 
 - Linux
-    -[[Linux]] | [[shell]] | [[Vim]]
+  - [[Linux]] | [[shell]] | [[Vim]]
 
--[[Mac]]
+- [[Mac]]
 
 ## 3-DataBase
 
--[[DB]]
+- [[DB]]
 
 ## 4-Tools
 
--[[Git]] | [[Github]] | [[Graphviz]] | [[VS]]
+- [[Git]] | [[Github]] | [[Graphviz]] | [[VS]]
 
 ## 5-Petroleum
 
--[[钻井现场数据采集领域知识积累]]
+- [[钻井现场数据采集领域知识积累]]
 
