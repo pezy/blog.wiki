@@ -22,6 +22,15 @@ use `git config -l` can show all the configuration of your git.
     git config --global (or --system or --local) --unset-all http.proxy
 ```
 
+## 为 git 设置 Shadowsocks 代理
+
+```sh
+git config --global http.proxy socks5://127.0.0.1:1080
+git config --global https.proxy socks5://127.0.0.1:1080
+```
+
+参考自: <https://gist.github.com/laispace/666dd7b27e9116faece6>
+
 ## git如何回滚
 
 刚才一次误操作仍然心有余悸，本想图省事直接在网页上为blog的post branch增加一个文件夹和一个markdown文档，结果不知怎么搞得合并到主gh-pages分支上去了。结果主分支一下子空了许多。立刻掏出命令行，找回之。
