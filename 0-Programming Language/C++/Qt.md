@@ -66,3 +66,19 @@ You should do like that:
 more:
 
 - [QButtonGroup](http://qt-project.org/doc/qt-4.8/qbuttongroup.html)
+
+## 安装 MSVC 版本的 Qt, 无法在 QtCreator 中调试
+
+一般会下列错误:
+
+```sh
+Could Not Run
+Unknown debugger type "No engine"
+Unable to create a debugger engine of the type "No engine"
+```
+
+查看 `Tools` -> `Options` -> `Build & Run` 中, 也会发现 Desktop Qt xxx MSCVxxxx xbit 前面有黄叹号标识.
+
+这原因是因为针对 MSVC 的 Debugger 没有自动检测到. 需要手动安装. 在 <https://developer.microsoft.com/en-US/windows/downloads/windows-10-sdk> 下载那个 exe.
+
+然后仅选择安装 Debugger 即可. 安装完成后, Desktop Qt xxx MSCVxxxx xbit 就会自动加载检测到的 Debugger, 请注意 x86 与 x64 不同路径的问题即可.
