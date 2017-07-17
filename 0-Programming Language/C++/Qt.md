@@ -82,3 +82,16 @@ Unable to create a debugger engine of the type "No engine"
 这原因是因为针对 MSVC 的 Debugger 没有自动检测到. 需要手动安装. 在 <https://developer.microsoft.com/en-US/windows/downloads/windows-10-sdk> 下载那个 exe.
 
 然后仅选择安装 Debugger 即可. 安装完成后, Desktop Qt xxx MSCVxxxx xbit 就会自动加载检测到的 Debugger, 请注意 x86 与 x64 不同路径的问题即可.
+
+## 用到了其他 Library 里的资源，链接时报错
+
+通常我们会用到 Library 里的类与接口，只要确保该类或接口正确导出，则可以正常使用了。但有时，我们会因为历史原因，使用到另一个 Library 里的资源文件。
+那么如何保证可以正确编译链接呢？
+
+```cpp
+QLibrary libResource("console"); // use console's resource.
+if (!libResource.load())
+    return -1;
+```
+
+加上以上这段语句即可。

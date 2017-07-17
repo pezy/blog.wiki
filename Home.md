@@ -2,7 +2,7 @@
 
 - C++
   - [[Cpp]] | [[C++ 表达式的优先级|Cpp#c-表达式的优先级]]
-  - [[Qt]] | [[Getter and Setter Macro|Qt#getter-and-setter-macro]] | [[如何保证弹出的对话框仅保持一个|Qt#如何保证弹出的对话框仅保持一个]] | [[QPainter painter(this)的作用|Qt#qpainter-painterthis的作用]] | [[QDialog的关闭事件|Qt#qdialog的关闭事件]] | [[check特定QRadioButton|Qt#check特定qradiobutton]] | [[安装 MSVC 版本的 Qt, 无法在 QtCreator 中调试|Qt#安装-msvc-版本的-qt-无法在-qtcreator-中调试]]
+  - [[Qt]] | [[Getter and Setter Macro|Qt#getter-and-setter-macro]] | [[如何保证弹出的对话框仅保持一个|Qt#如何保证弹出的对话框仅保持一个]] | [[QPainter painter(this)的作用|Qt#qpainter-painterthis的作用]] | [[QDialog的关闭事件|Qt#qdialog的关闭事件]] | [[check特定QRadioButton|Qt#check特定qradiobutton]] | [[安装 MSVC 版本的 Qt, 无法在 QtCreator 中调试|Qt#安装-msvc-版本的-qt-无法在-qtcreator-中调试]] | [[用到了其他 Library 里的资源，链接时报错|Qt#用到了其他-library-里的资源，链接时报错]]
   - [[STL]] | [[compare two vectors|STL#compare-two-vectors]] | [[让string包含空字符|STL#让string包含空字符]] | [[清除string中的所有空字符|STL#清除string中的所有空字符]] | [[十进制与二进制的互转|STL#十进制与二进制的互转]] | [[读取文件的基本方法|STL#读取文件的基本方法]]
   - [[WindowsAPI]] | [[fopen在VS中被认为不安全，应该使用什么函数代替?|WindowsAPI#fopen在vs中被认为不安全，应该使用什么函数代替]]
 - [[C]] | [[日期格式处理|C#日期格式处理]] | [[数学方法|C#数学方法]] | [[特殊的宏|C#特殊的宏]] | [[清除字符串中的空字符|C#清除字符串中的空字符]]
