@@ -160,6 +160,14 @@ git commit -c ORIG_HEAD
 git remote set-url origin git://new.url.here
 ```
 
+这个可能会有一个后遗症，就是修改后，再 pull 的时候可能会出现 `fatal: refusing to merge unrelated histories` 的错误。
+
+此时应该加上 `--allow-unrelated-histories`，如下所示：
+
+```sh
+git pull origin master --allow-unrelated-histories
+```
+
 ## 快速查看冲突列表
 
 ```sh
