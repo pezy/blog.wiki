@@ -24,9 +24,18 @@ use `git config -l` can show all the configuration of your git.
 
 ## 为 git 设置 Shadowsocks 代理
 
+HTTP URL:
+
 ```sh
 git config --global http.proxy socks5://127.0.0.1:1080
-git config --global https.proxy socks5://127.0.0.1:1080
+```
+
+如果使用的是 git URL:
+
+```sh
+vim ~/.ssh/config
+Host github.com
+ProxyCommand connect -H 127.0.0.1:1080 %h %p
 ```
 
 参考自: <https://gist.github.com/laispace/666dd7b27e9116faece6>
