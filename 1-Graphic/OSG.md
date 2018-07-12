@@ -104,21 +104,21 @@ image.save(fileName, "png");
 
 是编译OSG时遗漏了对3rdParty的配置。重新打开当时编译OSG的CMark，务必勾选上**Advanced**. 如下图所示：
 
-![CMark](https://db.tt/ImNWNOGZ)
+![CMark](https://user-images.githubusercontent.com/1147451/42615461-f379c792-85dc-11e8-875a-61073b111a1c.png)
 
 然后找到`FREETYPE_`开头的配置，也要填写正确，需要注意的是，引入目录要**选择ft2build.h所在的目录**。如下图所示：
 
-![FreeType](https://db.tt/GvV0SCx8)
+![FreeType](https://user-images.githubusercontent.com/1147451/42615465-f6568afe-85dc-11e8-94cf-cc026dd5e188.png)
 
 这样就基本解决了上述警告、以及字体无法加载的问题。
 
 若为PNG等图片加载的dll缺失，则又要注意另一点。即要先配置zlib。如下图所示：
 
-![ZLIB](https://db.tt/h67GKBba)
+![ZLIB](https://user-images.githubusercontent.com/1147451/42615464-f625a27c-85dc-11e8-842f-a261f26d384c.png)
 
 如果不配置这个，CMake是不会出现`PNG_`开头的一系列配置的。待配置完成、CMake刷新后，可找到`PNG_`开头的配置，填写即可。如下图所示：
 
-![PNG](https://db.tt/u1ZMyxgq)
+![PNG](https://user-images.githubusercontent.com/1147451/42615463-f5f23810-85dc-11e8-9a65-0bea48d4614d.png)
 
 OK,上述过程皆完成后，可再次点击Configure，并点击Generate。重新打开相应的项目，再次编译即可。
 
