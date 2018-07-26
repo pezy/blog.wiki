@@ -231,3 +231,12 @@ git add --force my/ignore/file.foo
 ```sh
 git checkout -b test origin/test
 ```
+
+## 在 git server 上创建一个新的 repo
+
+```sh
+mkdir foo.git
+cd foo.git
+git init --bare
+chown -R git:git .
+```
