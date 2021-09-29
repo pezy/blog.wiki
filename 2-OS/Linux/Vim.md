@@ -60,14 +60,6 @@
 set nu
 ```
 
-### 设置 Tab 长度
-
-```sh
-set tabstop=4
-set shiftwidth=4
-set expandtab
-```
-
 ## Vim 的Cpp配置
 
 ### 使用google style风格的缩进
@@ -90,4 +82,38 @@ let s:clang_library_path='/Library/Developer/CommandLineTools/usr/lib'
 if isdirectory(s:clang_library_path)
     let g:clang_library_path=s:clang_library_path
 endif
+
 ```
+### 直接使用插件
+
+最省心的方式便是使用<https://github.com/amix/vimrc> 了。
+为了将来上一些插件方便，建议直接安装 Awesome 模式。
+
+### 代码配色方案
+
+推荐使用<https://github.com/altercation/vim-colors-solarized>，如果正好你也使用 iTerm2 的话，请把你的 iTerm2 也设置成为同样的配色。
+下载该插件到 `.vim_runtime/my_plugins` 中，然后在`.vim_runtime/my_configs.vim` 中开启既可，如下：
+
+```sh
+syntax enable
+set background=dark
+colorscheme solarized
+```
+
+### 空格替代Tab, 并设置Tab列数
+
+依然是在`.vim_runtime/my_configs.vim` 中设置如下：
+```sh
+" 已有的 tab 显示为2空格
+set tabstop=2
+" 输入 tab 时，用2空格宽度
+set shiftwidth=2
+" 输入 tab 时，用空格替代之
+set expandtab
+```
+
+### 使用 ClangFormat 插件
+
+推荐使用 <https://github.com/rhysd/vim-clang-format>，下载到 `.vim_runtime/my_plugins` 中既可使用。
+
+使用方法: `:ClangFormat` 
